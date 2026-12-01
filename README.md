@@ -1,68 +1,51 @@
-# megawrat-releases
-# 📱 Megawrat (مجاورات) - العاشر في إيدك
+# MEGAWRAT (مجاورات) — Release Hub
 
-<p align="center">
-  <strong>The Ultimate Community App for the 10th of Ramadan City</strong><br>
-  <strong>التطبيق الخدمي والمجتمعي المتكامل لأهالي مدينة العاشر من رمضان</strong>
-</p>
+Official release information and distribution links for MEGAWRAT, the local marketplace and community application for 10th of Ramadan City, Egypt.
 
----
+> This repository is the public release hub. The application source code is maintained separately in the private `megawrat-app` repository.
 
-## 🌍 عن المشروع (About the Project)
+## About MEGAWRAT
 
-**مجاورات (Megawrat)** هو تطبيق ومجتمع رقمي شامل صُمم ليربط سكان، صنايعية، وأصحاب الأعمال في مدينة العاشر من رمضان ببعضهم البعض [1.2.1، 1.2.2]. يهدف المشروع إلى تسهيل الحياة اليومية وتوفير كل ما يحتاجه المواطن داخل أحياء ومجاورات المدينة في مكان واحد وبضغطة زر واحدة [1.2.1، 1.2.4].
+MEGAWRAT is designed to help residents discover local listings, services, and community information in one place. Its scope includes local classifieds, service discovery, lost-and-found workflows, and neighborhood-oriented browsing.
 
-**Megawrat** is a comprehensive community platform built specifically for the residents and businesses of the 10th of Ramadan City. It serves as a unified digital hub that connects people, local services, and businesses seamlessly.
+Product capabilities and availability can change between releases. Refer to the release notes for the exact functionality included in each published build.
 
----
+## Official links
 
-## 👤 المطور والمؤسس (Developer & Founder)
+- **Website:** https://megawrat.online
+- **Instagram:** https://www.instagram.com/megawrat10th/
+- **Developer portfolio:** https://ka2410.github.io/Karam_Portfolio/
+- **Developer GitHub:** https://github.com/Ka2410
+- **Support:** megawrat10th@gmail.com
 
-* **الاسم (Name):** كرم ربيع (Karam Rabie)
-* **الوظيفة (Role):** Full-Stack Software Engineer & Developer
-* **الموقع التعريفي (Portfolio):** [Karam_Portfolio](https://github.io)
-* **جيت هاب (GitHub):** [@ka2410](https://github.com)
-* **إنستغرام الشخصي (Instagram):** [@ka__2410](https://instagram.com)
-* **الحساب البرمجي (Tech Instagram):** [@ka__developer](https://instagram.com)
+## Download and installation
 
----
+Use the latest published release in the GitHub **Releases** section when an installer is attached. Check the release notes and platform requirements before installing.
 
-## 🚀 الميزات الرئيسية (Key Features)
+For Android, install only builds published through the official MEGAWRAT release channel. Do not install APK files from unverified mirrors.
 
-### 1. إعلانات العاشر (Local Classifieds)
-* سوق محلي متكامل للبيع والشراء حسب الحي والمجاورات السكنية (عقارات، سيارات، موبايلات، أثاث وديكور، إلكترونيات، موضة) [1.2.1، 1.4.1].
-* Location-based marketplace to buy and sell items directly within your neighborhood.
+Platform support, store availability, and installation steps must be confirmed in the relevant release notes. Do not assume that a platform is production-ready solely because the source project contains platform configuration.
 
-### 2. دليل الصنايعية (Verified Handymen & Services)
-* الوصول الفوري للصنايعية القريبين منك (سباكة، كهرباء، نجارة، دروس خصوصية، خياطة) مع ميزة رؤية التقييمات والتواصل المباشر.
-* Direct access to local handymen with client ratings and instant one-click communication.
+## Release notes
 
-### 3. قسم المفقودات (Smart Lost & Found)
-* نظام ذكي لرفع بلاغات المفقودات والموجودات بالصور، وتتميز البرمجة بأن البلاغ يُحذف تلقائياً بمجرد حل المشكلة.
-* A smart tracking system for lost and found items that automatically removes listings once resolved.
+Every release should include:
 
-### 4. تجربة مستخدم مرنة (Frictionless UX)
-* **تصفّح من غير تسجيل:** يمكن للمستخدم تصفح كافة الإعلانات والخدمات، ويُطلب التسجيل فقط عند التواصل أو إضافة إعلان لحماية الخصوصية.
-* **حي بحي:** ميزة برمجية للفلترة وعرض الإعلانات الأقرب جغرافيّاً للمستخدم أولاً.
+- A semantic version and publication date.
+- Supported platform and minimum requirements.
+- User-facing changes and fixes.
+- Known limitations.
+- Build provenance and checksum for downloadable artifacts, when available.
+- Clear upgrade or migration notes where required.
 
----
+## Reporting a problem
 
-## 🔗 الروابط الرسمية (Official Links)
+For a reproducible issue, include the app version, device/platform, steps to reproduce, expected behavior, and the actual result. Do not include passwords, authentication tokens, private user data, or screenshots containing sensitive information.
 
-* **الموقع الرسمي للتطبيق (Official Website):** [megawrat.online](https://megawrat.online)
-* **إنستغرام مجاورات الرسمي (App Instagram):** [@megawrat10th](https://instagram.com)
-* **الدعم الفني (Support Email):** megawrat10th@gmail.com
+## Developer
 
----
+**Karam Rabie** — Full-Stack Developer
 
-## ⚙️ متطلبات التشغيل والتنزيل (Download & Installation)
+- Portfolio: https://ka2410.github.io/Karam_Portfolio/
+- GitHub: https://github.com/Ka2410
 
-التطبيق متاح للتحميل المجاني والمباشر عبر الموقع الرسمي للأنظمة التالية:
-* **Android:** عبر ملف APK مباشر مع دعم ميزة التحميل السريع بواسطة الـ QR Code.
-* **iOS (iPhone):** مدعوم بالكامل مع توفير دليل خطوات التثبيت السلسة داخل الموقع.
-
----
-<p align="center">
-  © 2026 Megawrat — العاشر من رمضان. All Rights Reserved. <br>
-  Developed with ❤️ by Karam Rabie.
-</p>
+© 2026 MEGAWRAT. Product name and brand assets remain subject to their respective ownership rights.
